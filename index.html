@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roadbook Slovenia 2025</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      background: #f5f5f5;
+      font-family: Arial, sans-serif;
+    }
+
+    .topbar {
+      padding: 12px 16px;
+      background: white;
+      border-bottom: 1px solid #ddd;
+      text-align: center;
+      font-weight: bold;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .pdf-wrap {
+      height: calc(100vh - 50px);
+    }
+
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    .fallback {
+      padding: 20px;
+      text-align: center;
+    }
+
+    a.button {
+      display: inline-block;
+      padding: 12px 18px;
+      background: black;
+      color: white;
+      text-decoration: none;
+      border-radius: 10px;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">Roadbook Slovenia 2025</div>
+
+  <div class="pdf-wrap">
+    <iframe src="roadbook.pdf"></iframe>
+  </div>
+
+  <div class="fallback">
+    Se il PDF non si vede bene, aprilo qui:<br>
+    <a class="button" href="roadbook.pdf" target="_blank">Apri PDF</a>
+  </div>
+</body>
+</html>
